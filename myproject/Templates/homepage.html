@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block body %}
+<h2>Select Department</h2>
+
+<form method="get" action="{% url 'studentpage' %}">
+    <label for="department">Choose Department:</label>
+    <select name="department" id="department" onchange="this.form.submit()">
+        <option value="">-- Select Department --</option>
+        <option value="CSE">CSE Department</option>
+        <option value="EEE">EEE Department</option>
+        <option value="BBA">BBA Department</option>
+    </select>
+</form>
+{% endblock body %}
